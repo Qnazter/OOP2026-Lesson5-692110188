@@ -1,9 +1,17 @@
 package com.campus.shop.model;
 
 public class Shop {
-    String name;
-    Product[] items;
-    int count;
+    private String name;
+    private Product[] items;
+    private int count;
+
+    public String getName() {
+        return name;
+    }
+
+    public int getCount() {
+        return count;
+    }
 
     public Shop(String name) {
         this.name = name;
@@ -30,7 +38,7 @@ public class Shop {
 
     Product findByCode(String code) {
         for (int i = 0; i < count; i++) {
-            if (items[i].code.equals(code)) {
+            if (items[i].getCode().equals(code)) {
                 return items[i];
             }
         }
