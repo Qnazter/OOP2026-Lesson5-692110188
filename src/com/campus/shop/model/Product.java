@@ -50,13 +50,17 @@ public class Product {
     }
 
     public void setName(String name) {
-        if (!name.equals("") || !name.isEmpty()) {
+        if (name == null || name.isEmpty()) {
+            return;
+        } else {
             this.name = name;
         }
     }
 
     public void setCategory(String category) {
-        if (!category.equals("") || !category.isEmpty()) {
+        if (category == null || category.isEmpty()) {
+            return;
+        } else {
             this.category = category;
         }
     }
